@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "title": "奇波蛋距离提示",
+  "description": "图标只在大世界跑图时显示。特殊前缀用细紫色描边，灰色距离表示拾取前无法确认品质。",
+  "fields": [
+    {
+      "key": "range_m",
+      "type": "integer",
+      "label": "提示范围（米）",
+      "description": "显示设定范围内，客户端已加载或地图已有位置的野外奇波蛋。",
+      "min": 50,
+      "max": 50000,
+      "step": 50,
+      "default": 5000
+    },
+    {
+      "key": "debug_log",
+      "type": "checkbox",
+      "label": "记录调试日志",
+      "description": "记录场景切换、奇波蛋读取数量、显示数量和错误。",
+      "default": false
+    }
+  ]
+}
