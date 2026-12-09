@@ -75,4 +75,4 @@
 
 ## 项目来源
 
-本仓库发布由 AhKiu69 优化调整的奇波蛋距离提示。加载器由 [horizon8964](https://github.com/horizon8964/AzurLua) 开发。
+本模组由 AhKiu69 编写，源码采用 [MIT 许可证](LICENSE)。加载器由 [horizon8964](https://github.com/horizon8964/AzurLua) 开发。
