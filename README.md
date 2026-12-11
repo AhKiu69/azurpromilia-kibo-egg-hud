@@ -11,7 +11,7 @@
 >
 > Unofficial community mod. Use at your own risk. [完整免责声明 / Full disclaimer](DISCLAIMER.md)
 
-**[直接下载模组 ZIP · v0.1.10](https://github.com/AhKiu69/azurpromilia-kibo-egg-hud/releases/download/v0.1.10/kibo.eggmaster-0.1.10.zip)**
+**[直接下载模组 ZIP · v0.1.11](https://github.com/AhKiu69/azurpromilia-kibo-egg-hud/releases/download/v0.1.11/kibo.eggmaster-0.1.11.zip)**
 
 在大世界跑图时，为范围内可读取的野外奇波蛋显示图标和距离。数据来自客户端已加载的蛋和当前地图已有坐标的蛋记录，普通蛋也会显示。屏幕边缘的箭头指向画面外的蛋，距离按角色到蛋的直线距离计算，包含高度差。
 
@@ -64,7 +64,7 @@
 ## 安装
 
 1. 从 [horizon8964 的 AzurLua Releases](https://github.com/horizon8964/AzurLua/releases) 安装加载器。
-2. 下载 [kibo.eggmaster-0.1.10.zip](https://github.com/AhKiu69/azurpromilia-kibo-egg-hud/releases/download/v0.1.10/kibo.eggmaster-0.1.10.zip)。
+2. 下载 [kibo.eggmaster-0.1.11.zip](https://github.com/AhKiu69/azurpromilia-kibo-egg-hud/releases/download/v0.1.11/kibo.eggmaster-0.1.11.zip)。
 3. 在 AzurLua 管理器选择「导入 Lua 模组」，导入 ZIP 后启用模组。
 
 ## 相关模组
@@ -75,4 +75,8 @@
 
 ## 项目来源
 
-本模组由 AhKiu69 编写，源码采用 [MIT 许可证](LICENSE)。加载器由 [horizon8964](https://github.com/horizon8964/AzurLua) 开发。
+本模组由 AhKiu69 编写，源码采用 [PolyForm Noncommercial 1.0.0](LICENSE)。加载器由 [horizon8964](https://github.com/horizon8964/AzurLua) 开发。
+
+## 许可
+
+自 v0.1.11 起，本模组采用 [PolyForm Noncommercial 1.0.0](LICENSE)。个人娱乐、学习及其他符合许可的非商业用途可使用、修改和分享。分发时请保留许可条款或其链接，并附上 [版权声明](NOTICE.txt)。商业销售需另行取得授权。此前已按 MIT 发布的副本继续适用其原许可。
